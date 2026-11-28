@@ -1,0 +1,19 @@
+{
+  "appointment-lookup": {
+    "fields": [
+      "client",
+      "proof",
+      "appointment"
+    ],
+    "lost_replies": []
+  },
+  "appointment-move": {
+    "fields": [
+      "client",
+      "proof",
+      "appointment",
+      "slot"
+    ],
+    "lost_replies": []
+  }
+}
